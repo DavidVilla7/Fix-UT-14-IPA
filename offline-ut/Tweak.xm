@@ -1,4 +1,4 @@
 #import <Foundation/Foundation.h>
-extern void FUTRegisterIcebreakerProtocol(void);
+extern "C" void FUTRegisterIcebreakerProtocol(void);
 %ctor { @autoreleasepool { FUTRegisterIcebreakerProtocol(); } }
 
