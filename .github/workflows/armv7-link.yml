@@ -83,14 +83,14 @@ jobs:
           cp "$deb" dist/FIFA14LocalUT_0.9.6_iphoneos-arm.deb
 
       - name: Publish experimental pre-release
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, 'Publish touch diagnostics')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create v0.9.6 \
             --prerelease \
             --title "FIFA 14 Local UT 0.9.6 (touch diagnostics)" \
-            --notes "Experimental on-device MobileSubstrate tweak for FIFA 14 iOS. The game is 32-bit ARMv7 even on 64-bit devices; the dylib includes ARMv7 and ARM64. Based on the v0.7 device log, this build commits the authenticator state transition to local-authenticated state 3 and Origin status 3 rather than only overriding getters. It also logs Identity/Synergy login callbacks and Origin state notifications to Documents/FIFA14LocalUT.log. Runtime pack/login behavior must still be tested on-device. This is not yet a local FUT service or market database. Back up app data before installing." \
+            --notes "Touch diagnostics only. Records UIKit touch delivery in Documents/FIFA14TouchTrace.log. Does not restore previously modified assets or implement local UT." \
             dist/FIFA14LocalUT_0.9.6_iphoneos-arm.deb
 
       - name: Upload the package and build report
