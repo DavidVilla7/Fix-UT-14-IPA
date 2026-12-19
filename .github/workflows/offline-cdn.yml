@@ -37,6 +37,6 @@ jobs:
           test -n "$deb"
           dpkg-deb --info "$deb"
           cp "$deb" FIFA14Offline_0.9.9.deb
-          gh release create v0.9.9-cdn --prerelease --title "FIFA 14 offline CDN experiment" --notes "Experimental local response for bundled Icebreaker data. Login and UT entry are unverified." FIFA14Offline_0.9.9.deb
+          gh release create v0.9.9-cdn-build --prerelease --title "FIFA 14 offline CDN experiment" --notes "Experimental local response for bundled Icebreaker data. Login and UT entry are unverified." FIFA14Offline_0.9.9.deb
 
 # Rebuild with corrected linkage
