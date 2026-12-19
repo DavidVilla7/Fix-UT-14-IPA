@@ -1,0 +1,8 @@
+Package: com.davidvilla7.fifa14offline
+Name: FIFA 14 Offline CDN Experiment
+Version: 0.9.9
+Architecture: iphoneos-arm
+Description: Local Icebreaker CDN response experiment
+Maintainer: DavidVilla7
+Section: Tweaks
+Depends: mobilesubstrate
