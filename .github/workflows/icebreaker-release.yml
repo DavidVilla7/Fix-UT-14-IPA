@@ -2,7 +2,7 @@ name: Publish Icebreaker patch
 on:
   push:
     paths:
-      - "asset-patch/FIFA14LocalUT-assetpatch_0.9.5.deb"
+      - "asset-patch/FIFA14LocalUT-assetpatch_0.9.8.deb"
 permissions:
   contents: write
 jobs:
@@ -15,5 +15,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          dpkg-deb --info asset-patch/FIFA14LocalUT-assetpatch_0.9.5.deb
-          gh release create v0.9.5-icebreaker --prerelease --title "FIFA 14 Icebreaker patch 0.9.5" --notes "Experimental direct FUT entry route. On-device behavior remains unverified. Local market and save support are incomplete." asset-patch/FIFA14LocalUT-assetpatch_0.9.5.deb
+          dpkg-deb --info asset-patch/FIFA14LocalUT-assetpatch_0.9.8.deb
+          gh release create v0.9.8-icebreaker --prerelease --title "FIFA 14 Icebreaker patch 0.9.8" --notes "Experimental direct FUT entry route. On-device behavior remains unverified. Local market and save support are incomplete." asset-patch/FIFA14LocalUT-assetpatch_0.9.8.deb
