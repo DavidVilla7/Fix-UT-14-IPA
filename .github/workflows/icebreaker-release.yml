@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - "asset-patch/FIFA14LocalUT-assetpatch_0.9.8.deb"
+      - ".github/workflows/icebreaker-release.yml"
 permissions:
   contents: write
 jobs:
